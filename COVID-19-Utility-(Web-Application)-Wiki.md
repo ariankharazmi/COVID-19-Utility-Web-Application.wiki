@@ -30,7 +30,7 @@
 - Making the webpage into a hosted web application (via Streamlit Apps/GitHub pages)
 - Adding email notification system
 - Adding more COVID-19 Data statistics, such as ICU Bed Capacity and Community Levels (per CDC)
-- COVID-19 Data Predictive Model (To Be Determined)
+- COVID-19 Wave Predictive Model (To Be Determined)
 
 
 
