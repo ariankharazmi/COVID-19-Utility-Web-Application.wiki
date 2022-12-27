@@ -17,7 +17,7 @@
 * 10-26-22 - 1.3.5 - Very small fix: Backend changes, limited Johns Hopkins University data functionality added.
 * 10-29-22 - 1.3.6 - Moderate update: Added The New York Times as a new data source, added limited NYT functionality, foundations for National U.S COVID data added.
 * 11-01-22 - 1.4 - Minor patch: More limited NYT COVID Data API functionality added, added countrydata.py
-* 11-14-22 - *Streamlit WebApp* - Initialization: Streamlit Web application launches!
+* 11-14-22 - Streamlit Launch - Initialization: Streamlit Web Application functionality launches! No terminal required. 
 * 11-15-22 - 1.4.1 - Minor patch: NYT COVID Data functionality tweaked, added new dict() config, codebase changes.
 * 11-16-22 - 1.4.2 - Moderate update: New dict() config changes, temporary NYT codestrings left in for testing, added FIPS codes for U.S States dict() config, updated Quick Web Links section to account for new *updated* Coronavirus Bivalent Vaccine.
 * 12-09-22 - 1.4.3 - Minor patch: Cleaned up codebase, backend tweaks
