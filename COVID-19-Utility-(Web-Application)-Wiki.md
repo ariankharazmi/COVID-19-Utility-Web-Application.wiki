@@ -21,6 +21,7 @@
 * 11-15-22 - 1.4.1 - Minor patch: NYT COVID Data functionality tweaked, added new dict() config, codebase changes.
 * 11-16-22 - 1.4.2 - Moderate update: New dict() config changes, temporary NYT codestrings left in for testing, added FIPS codes for U.S States dict() config, updated Quick Web Links section to account for new *updated* Coronavirus Bivalent Vaccine.
 * 12-09-22 - 1.4.3 - Minor patch: Cleaned up codebase, backend tweaks
+* 12-31-22 - 1.4.4 - Small tweak (NYE Edition): Streamlit description tweaks and date/time functionality has been changed
 
 
 ## **Development Roadmap**
